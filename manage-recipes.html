@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Recipes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: white;
+        }
+
+        h2 {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .crud-card {
+            background-color: #1a1a1a;
+            border: 1px solid #d4af37;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .table {
+            border-color: #d4af37;
+        }
+
+        .table th {
+            color: #d4af37;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .table td {
+            color: #ddd;
+            vertical-align: middle;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        .form-control {
+            background-color: #111;
+            color: white;
+            border: 1px solid #d4af37;
+        }
+
+        .form-control:focus {
+            background-color: #111;
+            color: white;
+            border-color: #d4af37;
+            box-shadow: none;
+        }
+
+        .btn-gold {
+            background-color: #d4af37;
+            color: black;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            padding: 8px 16px;
+        }
+
+        .btn-gold:hover {
+            background-color: #f1c84b;
+            color: black;
+        }
+
+        .navbar {
+            border-bottom: 1px solid #d4af37;
+        }
+
+        footer {
+            border-top: 1px solid #d4af37;
+            margin-top: 50px;
+            padding: 20px;
+            text-align: center;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-black py-3">
+    <div class="container">
+        <a class="navbar-brand text-warning fw-bold" href="index.html">
+            🍽 Recipes
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="menu.html">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white active" href="manage-recipes.html">Manage Recipes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="about.html">About</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Manage Submitted Recipes</h2>
+        <a href="add-recipe.html" class="btn btn-gold">➕ Add New Recipe</a>
+    </div>
+
+    <div class="crud-card mb-4">
+        <div class="row g-3">
+            <div class="col-md-8">
+                <input type="text" id="searchInput" class="form-control" placeholder="🔍 Search database by name or ingredients...">
+            </div>
+            <div class="col-md-4">
+                <button class="btn btn-gold w-100" id="btnSort">Sort by Name ↑↓</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-responsive crud-card">
+        <table class="table table-dark table-hover m-0">
+            <thead>
+                <tr>
+                    <th style="width: 15%">Key / ID</th>
+                    <th style="width: 25%">Name</th>
+                    <th style="width: 35%">Ingredients</th>
+                    <th style="width: 10%">Calories</th>
+                    <th style="width: 15%">Actions</th>
+                </tr>
+            </thead>
+            <tbody id="recipeTableBody">
+                </tbody>
+        </table>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Recipes Sharing Project. All Rights Reserved.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="crud.js"></script>
+
+</body>
+</html>

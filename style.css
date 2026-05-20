@@ -1,0 +1,220 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
+    margin: 0;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    color: #d4af37;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: #d4af37;
+}
+
+.custom-navbar {
+    background-color: #000;
+    border-bottom: 1px solid #d4af37;
+    padding: 12px;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    margin-right: 12px;
+}
+
+.nav-link:hover {
+    color: #d4af37 !important;
+}
+
+.hero {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0');
+    background-size: cover;
+    background-position: center;
+}
+
+.recipe-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-8px);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.calories {
+    display: inline-block;
+    background: rgba(212,175,55,0.2);
+    color: #d4af37;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.custom-footer {
+    background: #000;
+    border-top: 1px solid #d4af37;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+.recipe-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+label {
+    color: #d4af37;
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-control {
+    background: #0f0f0f !important;
+    color: white !important;
+    border: 1px solid #333 !important;
+}
+
+.form-control::placeholder {
+    color: #aaa !important;
+}
+
+.form-control:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 10px rgba(212,175,55,0.3) !important;
+}
+
+.btn-warning {
+    background-color: #d4af37 !important;
+    border: none;
+    font-weight: bold;
+    color: #000;
+}
+
+.btn-warning:hover {
+    background-color: #b8942f !important;
+}
+
+.list-group-item {
+    background: #1a1a1a !important;
+    color: white !important;
+    border: 1px solid #333 !important;
+}
+
+table td,
+table th {
+    vertical-align: middle;
+}
+
+.edit-btn,
+.delete-btn {
+    margin: 2px;
+}
+
+.card {
+    border: 1px solid rgba(212,175,55,0.3);
+}
+
+#search-input {
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #333;
+}
+
+#search-input:focus {
+    border-color: #d4af37;
+    box-shadow: none;
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+    color: #dc3545;
+    font-size: 0.85em;
+    display: none;
+}
+
+.form-control.is-invalid ~ .invalid-feedback {
+    display: block;
+}
+
+.form-control.is-valid {
+    border-color: #198754 !important;
+}
+/* Дополнительные стили для идеального отображения картинок и сетки */
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65); /* Более мягкое затемнение фонового баннера */
+}
+
+/* Стилизация заголовка секции галереи */
+.gallery-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #d4af37;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+/* Ограничиваем пропорции и размеры карточек в динамической сетке */
+#gallery-grid .recipe-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+#gallery-grid .recipe-card img {
+    width: 100%;
+    height: 220px; /* Фиксированная гармоничная высота для картинок */
+    object-fit: cover; /* Картинка заполняет область без искажения пропорций */
+}
+
+/* Красивое оформление модального окна */
+.style-modal {
+    border: 1px solid #d4af37 !important;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.25);
+}
+
+.input-group-text {
+    border-right: none !important;
+}
